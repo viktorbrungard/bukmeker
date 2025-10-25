@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Bizon Barbershop</title>
+</head>
+<body>
+
+  <nav class="navigation">
+    <ul>
+      <li><a href="#main-section">Главная</a></li>
+      <li><a href="#services-section">Услуги</a></li>
+      <li><a href="#reviews-section">Отзывы</a></li>
+      <li><a href="#gallery-section">Галерея</a></li>
+      <li><a href="#contact-section">Контакты</a></li>
+      
+    </ul>
+  </nav>
+
+  <header class="header">
+    <img src="header.jpg" alt="Barbershop Header" class="header-background">
+    <div class="header-content">
+      <h1>Bizon Barbershop</h1>
+    </div>
+  </header>
+
+
+  <section id="main-section">
+      <div class="main">
+      <h2>Добро пожаловать в Bizon Barbershop</h2>
+      <p>Мы предлагаем высококачественные стрижки и уход за волосами в уютной атмосфере. Наши мастера - профессионалы своего дела, готовые создать стильный образ для каждого клиента.</p>
+    </div>
+  </section>
+
+
+
+  <div class="slider-container">
+    <div class="slider">
+        <div class="slide"><img src="gallery9.jpg" alt="Slide 1"></div>
+        <div class="slide"><img src="gallery4.jpg" alt="Slide 2"></div>
+        <div class="slide"><img src="gallery11.jpg" alt="Slide 3"></div>
+        
+    </div>
+    <button class="prev" onclick="prevSlide()">&#10094;</button>
+    <button class="next" onclick="nextSlide()">&#10095;</button>
+  </div>
+
+
+
+
+  <section id="services-section" class="services-section">
+    <h2>Наши Услуги</h2>
+    <div class="service-container">
+        <div class="service" id="service1">
+            <img src="gallery1.jpg" alt="Service 1">
+            <div class="service-info">
+                <h3>Мужские стрижки</h3>
+                <p>Стильные и модные стрижки подчеркнут вашу индивидуальность.</p>
+            </div>
+        </div>
+        <div class="service" id="service2">
+            <img src="gallery2.jpg" alt="Service 2">
+            <div class="service-info">
+                <h3>Бритье</h3>
+                <p>Классическое и современное бритье для настоящих джентльменов.</p>
+            </div>
+        </div>
+        
+    </div>
+  </section>
+
+  
+    <section id="prices-section" class="prices-section">
+      <h2>Цены на наши услуги</h2>
+      <div class="price">
+          <div class="price-info">
+              <h3>Мужские стрижки</h3>
+              <p class="pricing">Стильные и модные стрижки подчеркнут вашу индивидуальность.</p>
+          </div>
+          <div class="price-value">1500<span class="currency">₽</span></div>
+      </div>
+      <div class="price">
+          <div class="price-info">
+              <h3>Бритье</h3>
+              <p class="pricing">Классическое и современное бритье для настоящих джентльменов.</p>
+          </div>
+          <div class="price-value">1000<span class="currency">₽</span></div>
+      </div>
+      <div class="price">
+          <div class="price-info">
+              <h3>Уход за волосами</h3>
+              <p class="pricing">Профессиональные процедуры для заботы о вашей шевелюре.</p>
+          </div>
+          <div class="price-value">2000<span class="currency">₽</span></div>
+      </div>
+      
+    </section>
+
+  <section id="reviews-section">
+    <div class="reviews-section">
+        <h2>Отзывы клиентов</h2>
+        <div class="reviews-container">
+            <div class="review">
+                <p>"Лучший барбершоп в городе! Очень доволен результатом!"</p>
+                <p class="author">Александр, г. Москва</p>
+            </div>
+            <div class="review">
+                <p>"Профессиональные мастера и приятная атмосфера. Рекомендую!"</p>
+                <p class="author">Никита, г. Санкт-Петербург</p>
+            </div>
+            <div class="review">
+              <p>"Отличное место! Очень доволен!"</p>
+              <p class="author">Виктор, г. Новосибирск</p>
+          </div>
+        </div>
+        <div class="navigation-buttons">
+            <button onclick="showPreviousReview()">Предыдущий</button>
+            <button onclick="showNextReview()">Следующий</button>
+        </div>
+    </div>
+</section>
+  
+  <section id="gallery-section"> 
+    <div class="gallery-section"> 
+      <h2>Галерея</h2>
+      <div class="gallery-images">
+        <img src="gallery1.jpg" alt="Gallery 1">
+        <img src="gallery2.jpg" alt="Gallery 2">
+        <img src="gallery3.jpg" alt="Gallery 3">
+        </div>
+    </div>
+  </section>
+
+
+
+  <section id="products-section" class="products-section">
+    <h2>Наша Продукция</h2>
+    <div class="product-container">
+        <div class="product" id="product1">
+            <img src="gallery4.jpg" alt="Product 1">
+            <div class="product-info">
+                <h3>Гель для укладки</h3>
+                <p>Создайте стильные укладки с нашим профессиональным гелем.</p>
+            </div>
+        </div>
+        <div class="product" id="product2">
+            <img src="gallery5.jpg" alt="Product 2">
+            <div class="product-info">
+                <h3>Шампунь для волос</h3>
+                <p>Освежите свои волосы с нашим увлажняющим шампунем.</p>
+            </div>
+        </div>
+        
+    </div>
+  </section>
+
+
+
+
+  <section id="contact-section"> 
+    <div class="contact-section">
+    <h2>Наши Контакты</h2>
+      <p>Адрес: ул. Примерная, 123</p>
+      <p>Телефон: +7 (123) 456-78-90</p>
+      <p>Email: info@bizonbarbershop.com</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+      <p>&copy; 2023 Bizon Barbershop</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
